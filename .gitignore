@@ -1,0 +1,7 @@
+.pio/
+__pycache__/
+.DS_Store
+.vscode/
+engineering/builds/*/
+releases/*
+!releases/README.md
