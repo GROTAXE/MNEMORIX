@@ -2,7 +2,7 @@
 
 ![MNEMORIX Personal Memory Terminal wordmark with a magenta waveform on a dark background](assets/branding/github-banner.png)
 
-[![Release rc-0.1.0.a](assets/branding/release-badge.svg)](CHANGELOG.md#rc-010a) · [![Target Cardputer K132](assets/branding/hardware-badge.svg)](docs/COMPATIBILITY.md) · [![License PolyForm Noncommercial](assets/branding/license-badge.svg)](LICENSE)
+[![Release rc-0.1.0.a](assets/branding/release-badge.svg)](CHANGELOG.md#rc-010a) · [![Target Cardputer K132/ADV](assets/branding/hardware-badge.svg)](docs/COMPATIBILITY.md) · [![License PolyForm Noncommercial](assets/branding/license-badge.svg)](LICENSE) · [![Launcher Edition](assets/branding/launcher-badge.svg)](docs/INSTALLATION.md) · [![MMX Player over Wi-Fi](assets/branding/mmx-player-badge.svg)](#mmx-player-on-your-phone)
 
 **A personal memory terminal for M5Stack Cardputer.**
 
