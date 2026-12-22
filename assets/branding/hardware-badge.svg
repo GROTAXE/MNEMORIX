@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="183" height="22" viewBox="0 0 183 22" role="img" aria-label="TARGET Cardputer K132">
+  <rect x=".5" y=".5" width="182" height="21" rx="4" fill="#0c111b" stroke="#bdabff" />
+  <path d="M62 4v14" stroke="#bdabff" opacity=".45" />
+  <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="11">
+    <text x="10" y="15" fill="#bdabff">TARGET</text>
+    <text x="71" y="15" fill="#f3f5ff">Cardputer K132</text>
+  </g>
+</svg>

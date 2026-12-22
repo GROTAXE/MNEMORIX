@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b14">
+  <title>MMX Player</title>
+  <link rel="stylesheet" href="/mmx/player.css">
+  <script src="/mmx/player.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <div>
+        <h1>:MMX PLAYER:</h1>
+        <p>Personal Wireless Media System</p>
+      </div>
+      <div class="link-state">
+        <span id="connection" role="status">Connecting</span>
+        <span id="endpoint"></span>
+      </div>
+    </header>
+
+    <div class="desk">
+      <section id="deck" class="deck" aria-labelledby="track-title">
+        <div class="deck-caption"><span>Now playing</span><span id="playback-state" role="status">Standby</span></div>
+        <div class="cassette" aria-hidden="true">
+          <img src="/mmx/assets/cassette.svg" alt="" width="620" height="300">
+          <span class="reel left"></span><span class="reel right"></span>
+          <img id="cover" alt="" hidden>
+        </div>
+        <div class="track-meta">
+          <h2 id="track-title">Select a track</h2>
+          <p id="track-detail">Music and voice notes from your Cardputer</p>
+        </div>
+        <div id="meters" aria-hidden="true"></div>
+        <div class="ruler">
+          <label for="seek" class="sr-only">Playback position</label>
+          <input type="range" id="seek" min="0" max="1000" value="0" disabled>
+          <div class="time"><output id="elapsed" for="seek">0:00</output><span id="total">–:–</span></div>
+        </div>
+        <div class="transport">
+          <button type="button" id="shuffle" class="option" aria-pressed="false" disabled>Shuffle</button>
+          <button type="button" id="prev" aria-label="Previous track" disabled>⏮</button>
+          <button type="button" id="play" class="play" aria-label="Play" disabled>▶</button>
+          <button type="button" id="next" aria-label="Next track" disabled>⏭</button>
+          <button type="button" id="repeat" class="option" aria-pressed="false" disabled>Repeat</button>
+        </div>
+        <div class="deck-tools">
+          <button type="button" id="spectrum" class="small" aria-pressed="false" hidden>Spectrum</button>
+          <a id="download" class="small" hidden>Download</a>
+        </div>
+        <audio id="audio" preload="metadata"></audio>
+      </section>
+
+      <section class="library" aria-label="Media library">
+        <div class="library-bar" aria-label="Media libraries">
+          <button type="button" id="music" class="tab" aria-pressed="true">Music Library</button>
+          <button type="button" id="memories" class="tab" aria-pressed="false">Voice Memories</button>
+          <button type="button" id="queue" class="tab" aria-pressed="false">Queue <span id="queue-size">0</span></button>
+        </div>
+        <form id="access" hidden>
+          <h2 id="access-heading">Unlock Music Library</h2>
+          <p id="access-note">Find the Music access code on the Cardputer under MMX Settings → Connection Information.</p>
+          <label for="code">Access code</label>
+          <div class="join">
+            <input id="code" type="password" maxlength="12" minlength="12" autocomplete="off" spellcheck="false" required>
+            <button type="submit">Unlock</button>
+          </div>
+        </form>
+        <div id="filters" hidden>
+          <nav id="crumbs" aria-label="Current folder"></nav>
+          <div class="filter-row">
+            <label for="search" class="sr-only">Search tracks</label>
+            <input type="search" id="search" placeholder="Search title, artist or category">
+            <label for="sort" class="sr-only">Sort tracks</label>
+            <select id="sort"><option value="title">Title</option><option value="album">Album</option><option value="artist">Artist</option><option value="date">Newest</option><option value="duration">Duration</option></select>
+          </div>
+          <label id="category-wrap" hidden>Category <select id="category"><option value="">All categories</option></select></label>
+        </div>
+        <p class="list-message" id="library-status" aria-live="polite">Connecting to the Cardputer…</p>
+        <ol class="track-list" id="tracks"></ol>
+      </section>
+    </div>
+
+    <footer><span>GROTAXE INGENIREENG</span><span>Local media · Phone audio output</span></footer>
+  </main>
+</body>
+</html>
