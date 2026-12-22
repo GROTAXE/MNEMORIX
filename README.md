@@ -148,7 +148,7 @@ Open the **SETTINGS** tile on Grid page 01. Use up and down to select a category
 
 ## Get started
 
-The previous Launcher Edition build passed on-device acceptance on **M5Stack Cardputer (K132)**, including sound output and audio playback. On-device verification of this release candidate is pending. It requires an existing **bmorcelli Launcher** installation, a suitable application slot, and a **FAT32 microSD** card for files and settings. [Check compatibility](docs/COMPATIBILITY.md).
+The previous Launcher Edition build passed on-device acceptance on **M5Stack Cardputer (K132)**, including sound output and audio playback. The project owner has also accepted the rc-0.1.0.a image on K132. It requires an existing **bmorcelli Launcher** installation, a suitable application slot, and a **FAT32 microSD** card for files and settings. [Check compatibility](docs/COMPATIBILITY.md).
 
 1. Follow [Installation](docs/INSTALLATION.md) to verify the app image and check the available Launcher slot.
 2. Open **SETTINGS → Date & Time** and set your local time.

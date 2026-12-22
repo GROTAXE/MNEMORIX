@@ -16,4 +16,4 @@ Launcher Edition documentation for the build identified as `v0.1.0-dev.25` in **
 
 ### Compatibility
 
-The previous build passed on-device acceptance on M5Stack Cardputer K132, including sound output and audio playback. This release candidate displays PolyForm Noncommercial in About. Verification of this exact image on K132 is pending. Cardputer-Adv remains a firmware target pending separate device acceptance. [Compatibility](docs/COMPATIBILITY.md).
+The previous build passed on-device acceptance on M5Stack Cardputer K132, including sound output and audio playback. This release candidate displays PolyForm Noncommercial in About. The project owner accepted the rc-0.1.0.a binary on K132. Cardputer-Adv remains a firmware target pending separate device acceptance. [Compatibility](docs/COMPATIBILITY.md).

@@ -30,4 +30,4 @@ The default **Grid** groups applications across four pages. **Carousel** puts on
 
 ## What you need
 
-Launcher Edition runs through an existing bmorcelli Launcher installation. The previous build passed on-device acceptance on the **M5Stack Cardputer (K132)**, including audio playback. Verification of this release candidate is pending. Use a FAT32 microSD card to keep recordings, notes, music, and settings. Prepare the card and check the existing application slot before installing. [Installation](INSTALLATION.md) · [Compatibility](COMPATIBILITY.md).
+Launcher Edition runs through an existing bmorcelli Launcher installation. The previous build passed on-device acceptance on the **M5Stack Cardputer (K132)**, including audio playback. The project owner has also accepted the rc-0.1.0.a image on K132. Use a FAT32 microSD card to keep recordings, notes, music, and settings. Prepare the card and check the existing application slot before installing. [Installation](INSTALLATION.md) · [Compatibility](COMPATIBILITY.md).

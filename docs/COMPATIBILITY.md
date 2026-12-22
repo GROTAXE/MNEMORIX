@@ -8,7 +8,7 @@
 
 | Model | Status |
 | --- | --- |
-| **M5Stack Cardputer K132** | The project owner confirmed sound output and audio playback on the previous build. On-device verification of this release candidate is pending. Requires an existing bmorcelli Launcher installation and a suitable application slot. |
+| **M5Stack Cardputer K132** | The project owner confirmed sound output and audio playback on the previous build. The project owner has also accepted the rc-0.1.0.a image on K132. Requires an existing bmorcelli Launcher installation and a suitable application slot. |
 | **M5Stack Cardputer-Adv K132-Adv** | Firmware target. Separate device acceptance and analog audio checks are pending. |
 | **M5Stack Cardputer V1.1** | Shares an SDK board identity with the original Cardputer. Separate device acceptance is pending. |
 | Other Cardputer variants and generic ESP32-S3 boards | Outside the documented target set. |
